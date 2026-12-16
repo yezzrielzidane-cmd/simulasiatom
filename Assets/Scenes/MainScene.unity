@@ -737,16 +737,16 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1057476580}
   - {fileID: 881318625}
   - {fileID: 1360087234}
   - {fileID: 1872446237}
-  - {fileID: 1057476580}
   - {fileID: 1696406770}
+  - {fileID: 722556077}
+  - {fileID: 988240071}
   - {fileID: 942529375}
   - {fileID: 745176443}
   - {fileID: 407276244}
-  - {fileID: 722556077}
-  - {fileID: 988240071}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1872,7 +1872,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 270, y: 0}
-  m_SizeDelta: {x: 500, y: 400}
+  m_SizeDelta: {x: 480, y: 550}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &881318626
 MonoBehaviour:
@@ -4303,7 +4303,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 276, y: -41}
+  m_AnchoredPosition: {x: 294, y: 60}
   m_SizeDelta: {x: 450, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1872446238
@@ -4328,7 +4328,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'ATOM INFORMATION
 
-    
+
 
     Nama Unsur : Boron
 
@@ -4338,11 +4338,11 @@ MonoBehaviour:
 
     Nomor Massa : 9
 
-    
+
 
     PARTIKEL ATOM
 
-    
+
 
     Proton      : 4
 
@@ -4350,17 +4350,9 @@ MonoBehaviour:
 
     Elektron    : 5
 
-    
 
-    STRUKTUR ATOM
 
-    
-
-    Model       : Bohr
-
-    Kulit       : K dan L
-
-    Status      : Stabil'
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
